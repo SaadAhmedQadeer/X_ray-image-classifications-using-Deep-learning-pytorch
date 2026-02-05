@@ -183,20 +183,14 @@ The model achieved the following performance on the test set:
 
 | Metric | Score |
 |--------|-------|
-| Accuracy | XX.X% |
-| Precision | XX.X% |
-| Recall | XX.X% |
-| F1-Score | X.XXX |
-| Specificity | XX.X% |
-| AUC-ROC | X.XXX |
+| Accuracy | 75 % |
+| Precision | 80.49 % |
+| Recall | 66.0 % |
+| F1-Score | 0.7253 |
+| Specificity | 84 % |
+| AUC-ROC | 0.8632 |
 
-**Confusion Matrix**:
-```
-                Predicted
-                Normal  Pneumonia
-Actual Normal      XX       XX
-       Pneumonia   XX       XX
-```
+
 
 ### Key Findings
 
@@ -219,11 +213,6 @@ The project includes comprehensive visualizations:
 
 ## Future Improvements
 
-### Short-term
-- [ ] Implement cross-validation for robust performance estimation
-- [ ] Add Grad-CAM visualization for model interpretability
-- [ ] Experiment with other architectures (EfficientNet, DenseNet)
-- [ ] Hyperparameter tuning with grid/random search
 
 ### Medium-term
 - [ ] Multi-class classification (bacterial vs viral pneumonia)
@@ -238,14 +227,6 @@ The project includes comprehensive visualizations:
 - [ ] Regulatory approval pathway (FDA, CE marking)
 - [ ] Continuous learning pipeline for model updates
 
-## Clinical Considerations
-
-**Important Notes**:
-- This model is designed as a **screening tool** to assist healthcare professionals
-- It should **NOT** replace expert medical diagnosis
-- False negatives (missed pneumonia cases) are particularly concerning in medical applications
-- The model requires validation on diverse patient populations before clinical deployment
-- Regular monitoring and retraining are necessary to maintain performance
 
 ## References
 
@@ -257,9 +238,6 @@ The project includes comprehensive visualizations:
 
 Contributions are welcome! Please feel free to submit a Pull Request. For major changes, please open an issue first to discuss what you would like to change.
 
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
 
 ## Acknowledgments
 
@@ -267,12 +245,6 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - Pre-trained model: ResNet-18 from PyTorch Model Zoo
 - Framework: PyTorch and TorchVision
 
-## Contact
 
-Your Name - your.email@example.com
-
-Project Link: [https://github.com/yourusername/pneumonia-detection](https://github.com/yourusername/pneumonia-detection)
-
----
 
 **Disclaimer**: This is a research project and should not be used for actual medical diagnosis without proper validation and regulatory approval.
